@@ -1,0 +1,30 @@
+**LICENÇA DE USO DO PLUGIN CHASM PARA QGIS**
+
+Copyright (c) [Ano] [Nome dos Autores / Instituição]. Todos os direitos reservados.
+
+Este documento estabelece os termos e condições para o uso do **Plugin CHASM para QGIS** ("Software"). Ao baixar, instalar ou utilizar este Software, você concorda com os termos abaixo:
+
+**1. Concessão de Uso Gratuito**
+É concedida a você uma licença gratuita, não exclusiva e intransferível para baixar, instalar e utilizar o Software para fins acadêmicos, educacionais, de pesquisa ou profissionais.
+
+**2. Restrições de Redistribuição**
+Este Software **não é livre para redistribuição**. Sem a autorização prévia e por escrito dos detentores dos direitos autorais, você **não** pode:
+* Redistribuir, compartilhar, publicar ou hospedar o Software (ou seu código-fonte) em outros sites, repositórios ou mídias;
+* Vender, alugar, sublicenciar ou explorar comercialmente o Software;
+* Modificar o Software para fins de distribuição a terceiros.
+
+Caso queira indicar o Software a terceiros, compartilhe exclusivamente o link oficial de download disponibilizado pelos autores.
+
+**3. Obrigatoriedade de Citação**
+O uso deste Software em quaisquer trabalhos, artigos científicos, teses, dissertações, relatórios técnicos, mapas ou apresentações exige a citação obrigatória da publicação original da medida CHASM:
+
+> **SABOYA, Renato Tibiriçá de; PERES, Otavio Martins.** CHASM: A configurational measure of socio-spatial residential segregation. *Environment and Planning B: Urban Analytics and City Science*, v. 52, n. 6, p. 1464–1481, 2024. DOI: 10.1177/23998083241287701[cite: 33, 48].
+
+**4. Isenção de Garantias e Responsabilidade**
+O Software é fornecido "como está" (*as is*), sem garantias de qualquer tipo, expressas ou implícitas. Os autores não se responsabilizam por quaisquer danos diretos, indiretos ou perda de dados decorrentes do uso ou da incapacidade de uso do Software.
+
+---
+
+**Aviso prático sobre o QGIS:** Se a intenção for distribuir o plugin apenas em um site próprio ou diretamente para alunos e pesquisadores, essa licença funciona perfeitamente. Porém, se você planeja publicá-lo no **Repositório Oficial de Plugins do QGIS**, vale lembrar que a plataforma exige compatibilidade com a licença **GPLv2** (que obrigatoriamente permite a redistribuição e modificação do código).
+
+Se quiser, posso ajustar esse texto para incluir uma cláusula específica sobre uso comercial ou gerar uma versão em inglês para o arquivo `LICENSE` do projeto.

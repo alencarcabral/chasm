@@ -1,0 +1,24 @@
+# Ambientes e instaladores distribuidos separadamente do codigo-fonte.
+/Python37/
+/Python311-32/
+/py39_env/
+/python_env/
+/*.zip
+/*.exe
+/*.msi
+/dist/
+
+# Metadados do Windows e arquivos gerados.
+*:Zone.Identifier
+*:SmartScreen:*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# Configuracoes locais do ambiente de trabalho.
+/.agents/
+/.codex/
+/.aws/

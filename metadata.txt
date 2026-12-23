@@ -1,0 +1,47 @@
+# This file contains metadata for your plugin.
+
+# This file should be included when you package your plugin.# Mandatory items:
+
+[general]
+name=Chasm Calculator
+qgisMinimumVersion=3.0
+description=O índice CHASM foi desenvolvido em coautoria por Renato Tibiriçá de Saboya e Otavio Martins Peres, publicado em 2024 na revista Environment and Planning B: Urban Analytics and City Science. O plugin CHASM para o QGIS é uma ferramenta desenvolvida para automatizar os procedimentos de cálculo da medida de segregação socioespacial CHASM, integrando operações espaciais do QGIS com as análises configuracionais do sDNA. 
+version=0.1
+author=Alencar Cabral; Renato Tibiriçá de Saboya; Eduardo Oliveira (coautor)
+email=alencar@univali.br
+
+about=Provide a brief description of the plugin and its purpose.
+
+tracker=https://github.com/alencarcabral/chasm/issues
+repository=https://github.com/alencarcabral/chasm
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=python
+
+homepage=https://github.com/alencarcabral/chasm
+category=Plugins
+icon=icon.png
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+Category of the plugin: Raster, Vector, Database or Web
+# category=
+
+# If the plugin can run on QGIS Server.
+server=False
+

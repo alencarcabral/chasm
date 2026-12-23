@@ -1,0 +1,15 @@
+Manual de instalacao do Chasm Calculator
+
+Autor: Alencar Cabral
+Coautor: Eduardo Oliveira (Eduardo7660)
+Repositorio: https://github.com/alencarcabral/chasm
+
+1. Instalar QGIS.
+
+2. Instalar o complemento por dentro do QGIS chamado "Spreadsheet Layers".
+
+3. Instalar Microsoft Visual C++ 2008 Redistributable x64.Executando o arquivo `vcredist_x64.exe` enviado junto com este pacote.
+
+4. Depois disso, execute o arquivo 'install_chasm.bat' com o QGIS ainda fechado.
+
+5. Aguarde a conclusao do processo. Ao final, o plugin e as dependencias do sDNA devem estar configurados no ambiente do QGIS.
